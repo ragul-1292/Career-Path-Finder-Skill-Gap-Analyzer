@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Career Path Finder</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>🚀 Career Path Finder & Skill Gap Analyzer</h1>
+
+    <div class="form-box">
+
+        <label>Name</label>
+        <input type="text" id="name" placeholder="Enter Your Name">
+
+        <label>Select Career</label>
+        <select id="career">
+            <option>Frontend Developer</option>
+            <option>Java Developer</option>
+            <option>Python Developer</option>
+            <option>Data Analyst</option>
+        </select>
+
+        <label>Your Skills (comma separated)</label>
+        <textarea id="skills" rows="5"
+            placeholder="HTML,CSS,JavaScript"></textarea>
+
+        <button onclick="analyzeSkills()">
+            Analyze Skills
+        </button>
+
+    </div>
+
+    <div id="result"></div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
